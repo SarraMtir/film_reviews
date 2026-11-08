@@ -1,0 +1,28 @@
+  body{
+    background-image: url(./images/fond.jpg);
+
+  }
+ .barredenav{
+    background-color: rgb(150, 165, 180,0.4);
+   
+  }
+main{
+    height: 1000px;
+}
+footer{
+    height:170px;
+    background-color: rgb(150, 165, 180,0.4);
+
+
+}
+hr{
+    width:70%;
+}
+footer li a{
+    color: rgb(52, 51, 51);
+    text-decoration: none;
+}
+footer li a:hover{
+    color: rgb(13, 13, 13);
+    text-decoration: none;
+}
