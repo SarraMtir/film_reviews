@@ -1,5 +1,6 @@
   body{
-    background-image: url(./images/fond.jpg);
+    background-color: #141515;
+
 
   }
  .barredenav{
@@ -7,22 +8,113 @@
    
   }
 main{
-    height: 1000px;
+    padding-top: 5px;
 }
+
 footer{
     height:170px;
+    width:100%;
     background-color: rgb(150, 165, 180,0.4);
+    color: aliceblue;
+
 
 
 }
+.nav-item a{
+    color: aliceblue;
+}
+.navbar-brand{
+    color: aliceblue;
+}
+
 hr{
     width:70%;
 }
 footer li a{
-    color: rgb(52, 51, 51);
+    color: rgb(198, 191, 191);
     text-decoration: none;
 }
 footer li a:hover{
-    color: rgb(13, 13, 13);
+    color: rgb(241, 240, 240);
     text-decoration: none;
+}
+
+section{
+    margin: 55px 0px;
+    padding:50px;
+}
+button a{
+    color: beige;
+    text-decoration:none;
+}
+.welcome{
+    text-align:center;
+
+    
+}
+#welcome{
+    background-image: linear-gradient(to bottom, rgba(0,0,0,0), #151515),  url("./horizontal/3.jpg");
+    background-repeat:no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.welcome h1,h2{
+    color: aliceblue;
+}
+.welcome button{
+    margin: 20px 10px;
+}
+#fonct h3{
+    color: aliceblue;
+
+}
+.fonction{
+    background-color:rgb(106, 106, 123);
+    display: inline-block;
+    border-radius: 10px;
+    margin:20px;
+    width:200px;
+}
+.fonction p{
+    color: aliceblue;
+    margin:10px;
+    text-align:center;
+}
+.fonction p:hover{
+    color: rgb(28, 29, 30);
+    margin:10px;
+    text-align:center;
+}
+.fonction:hover{
+    border: solid 2px rgb(244, 244, 244);
+    background-color: rgb(217, 223, 228);
+}
+.containerfonct{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+h3{
+    text-align: center;
+}
+.card-body{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#popular{
+    display: inline-block;
+}
+.card img{
+    aspect-ratio:2/3;
+    object-fit: cover;
+}
+.card button{
+    margin-top: 10px;
+}
+#popular h3{
+    color: aliceblue;
+    margin-bottom: 20px;
 }

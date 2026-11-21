@@ -8,47 +8,118 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg fixed-top barredenav">
-            <div class="container">
-                <a class="navbar-brand" href="index.html">Home</a>
+    <div class="container">
+        <div class="row">
+            <header>
+                <nav class="navbar navbar-expand-lg fixed-top barredenav">
+                    <div class="container" >
+                        <a class="navbar-brand" href="index.html">Home</a>
 
-                <button class="navbar-toggler" type="button"
-                        data-bs-toggle="collapse" data-bs-target="#navbarcollapse"
-                        aria-controls="navbarcollapse" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+                        <button class="navbar-toggler" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#navbarcollapse"
+                                aria-controls="navbarcollapse" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
 
-                <div class="collapse navbar-collapse" id="navbarcollapse">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item"><a href="profile.html" class="nav-link">Profile</a></li>
-                        <li class="nav-item"><a href="catalogue.html" class="nav-link">Movies</a></li>
-                        <li class="nav-item"><a href="login.html" class="nav-link">Login</a></li>
-                    </ul>
+                        <div class="collapse navbar-collapse" id="navbarcollapse">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item"><a href="profile.html" class="nav-link">Profile</a></li>
+                                <li class="nav-item"><a href="catalogue.html" class="nav-link">Movies</a></li>
+                                <li class="nav-item"><a href="login.html" class="nav-link">Login</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+        </div>
+
+        <div class="row">
+            <main>
+                <section id="welcome">
+                    <div class="welcome">
+                            <h1 class="display-1">Welcome <br></h1>
+                            <h2 >All your movies in one place</h2>
+                            <button class="btn btn-primary"><a href="login.html">Login</a></button>
+                            <button class="btn btn-primary"><a href="login.html">sign up</a></button>
+                            
+                        </div>
+
+                </section>
+                
+                <section id="fonct">
+                    <h3 class="display">What you can do</h3>
+                    <div class="containerfonct">
+                        <div class="fonction">
+                            <p>Keep track of movies you want to watch and your watchlist</p>
+                        </div>
+                        <div class="fonction">
+                            <p>Log movies, review them and heart your favourites</p>
+                        </div>
+                        <div class="fonction">
+                            <p>Get movies trailers, actors and read people's reviews</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="popular">
+                    <div class="container">
+                        <div class="row">
+                            <h3 class="display">Popular Movies</h3>
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <img class="card-img-top" src="./images/littlewomen.jpg" alt="little women">
+                                        <button class="btn btn-secondary">See Movie</button>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <img class="card-img-top" src="./images/whiplash.jpg" alt="little women">
+                                        <button class="btn btn-secondary">See Movie</button>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <img class="card-img-top" src="./images/lalaland.jpg" alt="little women">
+                                        <button class="btn btn-secondary">See Movie</button>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+
+            </main>
+        </div>
+        
+        
+
+            <footer>
+
+                <ul class="d-flex justify-content-center footerlinks gap-4 pt-4 ">
+                    <li class="list-inline-item"><a href="profile.html" >Profile</a></li>
+                    <li class="list-inline-item"><a href="catalogue.html" >Movies</a></li>
+                    <li class="list-inline-item"><a href="login.html">Login</a></li>
+                </ul>
+                <div class="d-flex justify-content-center">
+                    <hr>
                 </div>
-            </div>
-        </nav>
-    </header>
+                <div class="d-flex justify-content-center">
+                    <p><br>@Copyright Sarra Mtir</p>
+                </div>
 
-    <main>
-    </main>
+            </footer>
+        
 
-    <footer>
-
-        <ul class="d-flex justify-content-center footerlinks gap-4 pt-4 ">
-            <li class="list-inline-item"><a href="profile.html" >Profile</a></li>
-            <li class="list-inline-item"><a href="catalogue.html" >Movies</a></li>
-            <li class="list-inline-item"><a href="login.html">Login</a></li>
-        </ul>
-        <div class="d-flex justify-content-center">
-            <hr>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
         </div>
-        <div class="d-flex justify-content-center">
-            <p><br>@Copyright Sarra Mtir</p>
-        </div>
-
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
