@@ -8,7 +8,7 @@
    
   }
 main{
-    padding-top: 5px;
+    padding-top: 0px;
 }
 
 footer{
@@ -53,9 +53,9 @@ button a{
     
 }
 #welcome{
-    background-image: linear-gradient(to bottom, rgba(0,0,0,0), #151515),  url("./horizontal/3.jpg");
+    background-image: linear-gradient(to bottom, rgba(0,0,0,0), #151515),  url("./horizontal/2.jpg");
     background-repeat:no-repeat;
-    background-position: center;
+    background-position: top;
     background-size: cover;
 }
 .welcome h1,h2{

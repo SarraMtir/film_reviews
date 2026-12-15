@@ -1,0 +1,50 @@
+  body{
+    background-color: #141515;
+    color:white;
+
+
+  }
+ .barredenav{
+    background-color: rgb(150, 165, 180,0.4);
+   
+  }
+
+footer{
+    height:170px;
+    width:100%;
+    background-color: rgb(150, 165, 180,0.4);
+    color: aliceblue;
+
+
+
+}
+.nav-item a{
+    color: aliceblue;
+}
+.navbar-brand{
+    color: aliceblue;
+}
+
+footer hr{
+    width:70%;
+}
+footer li a{
+    color: rgb(198, 191, 191);
+    text-decoration: none;
+}
+footer li a:hover{
+    color: rgb(241, 240, 240);
+    text-decoration: none;
+}
+
+section{
+    margin-bottom: 55px 0px;
+    padding:30px;
+}
+#pfp{
+    padding:10px;
+}
+
+label{
+    color:black;
+}

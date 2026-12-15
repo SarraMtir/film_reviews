@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Women</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="films.css">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <header>
+                <nav class="navbar navbar-expand-lg fixed-top barredenav">
+                    <div class="container" >
+                        <a class="navbar-brand" href="littlewomen.html">Little Women</a>
+
+                        <button class="navbar-toggler" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#navbarcollapse"
+                                aria-controls="navbarcollapse" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse" id="navbarcollapse">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item"><a href="profile.html" class="nav-link">Profile</a></li>
+                                <li class="nav-item"><a href="catalogue.html" class="nav-link">Movies</a></li>
+                                <li class="nav-item"><a href="login.html" class="nav-link">Login</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+        </div>
+        <div class="row image">
+        </div>
+            <main> 
+                <div class="row">
+                    <div class="col-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <img class="img-fluid" src="./images/littlewomen.jpg" alt="little women">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-5 description">
+                        <h1 class="display-5 fw-bold">Little Women (2019) -Directed by Greta Gerwig</h1> 
+
+                        <p>Little Women is a coming-of-age novel that follows the lives of the four March sisters—Meg, 
+                            Jo, Beth, and Amy—and details their passage from childhood to womanhood. It is set during and 
+                            after the American Civil War in a New England setting and is loosely based on the lives of the
+                            author and her three sisters.</p>
+                        
+                        <div class="container py-5">
+                            <ul class="nav nav-tabs">
+                                <li class="nav-item">
+                                    <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#actors">Actors</button>
+                                </li>
+                                <li class="nav-item">
+                                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#genres">Genres</button>
+                                </li>
+                                <li class="nav-item">
+                                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#details">Details</button>
+                                </li>
+                            </ul>
+                            <div class="tab-content border border-top-0 p-3">
+                                <div class="tab-pane fade show active" id="actors">Saoirse Ronan -- Timothee Chalamet -- Florence Pugh -- Emma Watson
+                                    -- Laura Dern -- Elisa Scanlen -- Tracy Letts -- Bob Odenkirk -- James Norton -- Louis Garrel -- Jayne Houdyshell 
+                                    -- Chris Cooper -- Meryl Streep -- Rafael Silva -- Mason Alban -- Emily Edström -- Maryann Plunkett -- Hadley Robinson
+                                    -- Lonnie Farmer -- Charlotte Kinder -- Ana Cruz Kayne -- Edgar Damatian -- Erin Rose -- Lizzie Short -- Dash Barber
+                                    -- Edward Fletcher -- Sasha Frolova -- David J. Curtis -- Harper Pilat</div>
+                                
+                                <div class="tab-pane fade" id="genres">Drama -- Romance</div>
+                                <div class="tab-pane fade" id="details"> <span class="detailsection">Director:</span> Greta Gerwig <br> <span class="detailsection">year:</span> 2019 <br> <span class="detailsection">country:</span> USA <br> <span class="detailsection">Studios:</span> Columbia Pictures -- Regency Enterprises -- Pascal Pictures</div>
+                            </div>
+                        </div>
+
+                        
+                    </div>
+
+                    <div class="col-3">
+                        <div class="activities">
+                            <div class="icons">
+                                <img src="./icones/watched.png" id="watched" alt="">
+                                <img src="./icones/heart.png" id="like" alt="">
+                                <img src="./icones/watchlist.png" id="watchlist" alt="">
+
+                            </div>
+                            <div class="icons">
+                                <p>Watch</p>
+                                <p>ㅤlike</p>
+                                <p> watchlist</p>
+
+                            </div>
+                            <hr>
+                            <div class="rating">
+                                <p>Rating</p><br>
+                                <img src="./icones/star.png" id="star1" alt="">
+                                <img src="./icones/star.png" id="star2" alt="">
+                                <img src="./icones/star.png" id="star3" alt="">
+                                <img src="./icones/star.png" id="star4" alt="">
+                                <img src="./icones/star.png" id="star5" alt="">
+                            </div>
+
+                            <hr>
+                            <div>
+                                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#Modalreview">Leave a review</button>
+                                <div class="modal fade" id="Modalreview" tabindex="-1" aria-labelledby="Modalreviewlabel" aria-hidden="true">
+                                    <div class="modal-dialog">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h2 class="modal-title fs-5" id="Modalreviewlabel">I watched...</h2>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                
+                                                <h3>Little Women (2019)</h3>
+                                                <form>
+                                                    <p id="date"></p>
+                                                    <br>
+                                                    <textarea name="review" id="review" width="70%"></textarea>
+                                                    <br>
+                                                    <input type="button" value="submit">
+                                                </form>
+
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+        </div>
+
+
+        <footer>
+
+            <ul class="d-flex justify-content-center footerlinks gap-4 pt-4 ">
+                <li class="list-inline-item"><a href="profile.html" >Profile</a></li>
+                <li class="list-inline-item"><a href="catalogue.html" >Movies</a></li>
+                <li class="list-inline-item"><a href="login.html">Login</a></li>
+            </ul>
+            <div class="d-flex justify-content-center">
+                <hr>
+            </div>
+            <div class="d-flex justify-content-center">
+                <p><br>@Copyright Sarra Mtir</p>
+            </div>
+
+        </footer>
+        
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </div>
+</body>
+</html>

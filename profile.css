@@ -1,0 +1,97 @@
+  body{
+    background-color: #141515;
+    color:white;
+
+
+  }
+ .barredenav{
+    background-color: rgb(150, 165, 180,0.4);
+   
+  }
+
+footer{
+    height:170px;
+    width:100%;
+    background-color: rgb(150, 165, 180,0.4);
+    color: aliceblue;
+
+
+main{
+    padding-top: 50px;
+}
+}
+.nav-item a{
+    color: aliceblue;
+}
+.navbar-brand{
+    color: aliceblue;
+}
+
+footer hr{
+    width:70%;
+}
+footer li a{
+    color: rgb(198, 191, 191);
+    text-decoration: none;
+}
+footer li a:hover{
+    color: rgb(241, 240, 240);
+    text-decoration: none;
+}
+
+section{
+    margin-bottom: 55px 0px;
+    padding:30px;
+}
+#pfp{
+    padding:10px;
+}
+.formulaire{
+    display:none;
+}
+#photo{
+    width:200px !important;
+    height:200px !important;
+    border-radius:50%;
+    object-fit: cover;
+}
+.user{
+    display:inline-block;
+}
+.stats{
+    display:flex;
+    justify-content: space-evenly;
+}
+.card-body{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    height:500px;
+}
+#insertbio{
+    color:gray;
+}
+#creationdate{
+    color:gray;
+}
+header{
+    margin-bottom: 35px;
+}
+.modal-body img{
+    width:130px;
+    height:auto;
+}
+.modal-header, .modal-body{
+    background-color:#343e3e;
+}
+.photosfav{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.replace{
+    aspect-ratio:2/3;
+    object-fit: cover;
+    height:450px;
+    width:auto;
+}
