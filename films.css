@@ -52,7 +52,7 @@ footer{
 }
 
 hr{
-    width:70%;
+    width:100%;
 }
 footer li a{
     color: rgb(198, 191, 191);
@@ -97,4 +97,22 @@ button a{
 .modal-header, .modal-body{
     background-color:#343e3e;
 }
+.bi{
+    font-size:40px;
+    color:gray;
+}
+#reviewsection{
+    margin-left:400px;
+    margin-right: 200px;
+    margin-bottom: 50px;
+}
 
+#reviewsection img{
+    width:50px;
+    height:auto;
+    border-radius: 50%;
+    margin-bottom:20px;
+}
+#reviewsection h3{
+    margin-bottom: 20px;
+}
