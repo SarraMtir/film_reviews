@@ -48,3 +48,10 @@ section{
 label{
     color:black;
 }
+.btnredirect{
+    background-color:rgb(179, 9, 9);
+    border:rgb(179, 9, 9);
+}
+.btnredirect:hover{
+    background-color: rgb(228, 82, 82);
+}

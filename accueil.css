@@ -53,9 +53,9 @@ button a{
     
 }
 #welcome{
-    background-image: linear-gradient(to bottom, rgba(0,0,0,0), #151515),  url("./horizontal/2.jpg");
+    background-image: linear-gradient(to bottom, rgba(0,0,0,0), #151515),  url("./horizontal/cinemabg.jpg");
     background-repeat:no-repeat;
-    background-position: top;
+    background-position: center;
     background-size: cover;
 }
 .welcome h1,h2{
@@ -69,7 +69,7 @@ button a{
 
 }
 .fonction{
-    background-color:rgb(106, 106, 123);
+    background-color:rgb(179, 9, 9);
     display: inline-block;
     border-radius: 10px;
     margin:20px;
@@ -113,6 +113,14 @@ h3{
 }
 .card button{
     margin-top: 10px;
+    background-color:rgb(179, 9, 9) ;
+    border:rgb(84, 20, 20);
+}
+
+.card button:hover{
+    margin-top: 10px;
+    background-color:rgb(218, 87, 87) ;
+    border:rgb(84, 20, 20);
 }
 #popular h3{
     color: aliceblue;
