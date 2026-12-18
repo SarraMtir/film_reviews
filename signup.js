@@ -50,8 +50,8 @@ creation.addEventListener("click", ()=>{
      verif_email();
      verif_user();
      if(verif_email() && verif_user() && verif_pass()){
-        localStorage.setItem("username",username.value);
-        localStorage.setItem("bio",bio.value);
+        sessionStorage.setItem("username",username.value);
+        sessionStorage.setItem("bio",bio.value);
         window.location.href="profile.html";
      }
 

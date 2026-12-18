@@ -4,7 +4,7 @@ watchlist=document.getElementById("watchlist");
 let nbclick1=0;
 let nbclick2=0;
 let nbclick3=0;
-let username=localStorage.getItem("username");
+let username=sessionStorage.getItem("username");
 let submitrev=document.getElementById("submitrev");
 let review=document.getElementById("review");
 let reviewtext=document.getElementById("reviewtext");
@@ -12,8 +12,7 @@ let col=document.getElementById("col");
 let star=document.querySelectorAll(".star");
 let nbclick4=0; 
 let rating=0;
-let nbwatched=Number(localStorage.getItem("nbwatched"))|| 0;
-let nbliked= Number(localStorage.getItem("nbliked"))|| 0;
+
 
 
 //watch w like w watchlist (sans incrémentation)
@@ -23,14 +22,13 @@ watch.addEventListener("click", ()=>{
         watch.classList.remove("bi-eye-fill");
         watch.classList.add("bi-eye");
         nbwatched = nbwatched-1;
-        localStorage.setItem("nbwatched", Number(nbwatched));
-        console.log(nbwatched);
+
     }
     else{
         watch.classList.remove("bi-eye");
         watch.classList.add("bi-eye-fill");
         nbwatched += 1;
-        localStorage.setItem("nbwatched", Number(nbwatched));
+
     }
     
 })
@@ -41,13 +39,13 @@ like.addEventListener("click", ()=>{
         like.classList.remove("bi-heart-fill");
         like.classList.add("bi-heart");
         nbliked= nbliked-1;
-        localStorage.setItem("nbliked", nbliked);
+
     }
     else{
         like.classList.remove("bi-heart");
         like.classList.add("bi-heart-fill");
         nbliked +=1;
-        localStorage.setItem("nbliked", nbliked);
+
     }
 
     
