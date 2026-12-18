@@ -23,6 +23,9 @@ inputfilm.addEventListener("input", ()=>{
             img.src="./images/"+ images[i]+".jpg";
             zoneimages.appendChild(img);
             nb=1;
+            img.addEventListener("click", ()=>{
+                window.location.href=images[i]+".html";
+            })
         }
         if(nb===0 && inputfilm.value!==""){
             erreur.textContent="No movie found";

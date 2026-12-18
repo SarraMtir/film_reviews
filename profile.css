@@ -100,3 +100,11 @@ header{
     flex-direction: column;
     align-items: center;
 }
+.add{
+    background-color: rgb(179, 9, 9);
+    border:rgb(179, 9, 9);
+    margin:20px;
+}
+.add:hover{
+    background-color: rgb(218, 87, 87);
+}

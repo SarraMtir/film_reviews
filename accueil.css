@@ -126,3 +126,10 @@ h3{
     color: aliceblue;
     margin-bottom: 20px;
 }
+.btnwelcome{
+    background-color:rgb(218, 87, 87);
+    border-color: rgb(218, 87, 87);
+}
+.btnwelcome:hover{
+    background-color: rgb(245, 167, 167);
+}
